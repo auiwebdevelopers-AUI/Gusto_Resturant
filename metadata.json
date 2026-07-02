@@ -1,0 +1,6 @@
+{
+  "name": "Gusto Restaurant",
+  "description": "A premium interactive restaurant website featuring an online menu, real-time table reservations, shopping cart, customizable offers, multiple languages, location maps, and interactive order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
